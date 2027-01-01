@@ -36,7 +36,7 @@ jobs:
     timeout-minutes: 10
     steps:
       - name: Find and link related issues
-        uses: actions/github-script@v8
+        uses: actions/github-script@v9
         with:
           script: |
             // ---------- settings ----------
